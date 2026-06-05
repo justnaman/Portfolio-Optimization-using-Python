@@ -1,0 +1,31 @@
+2026-06-05 07:40:02,504 - INFO - Starting Portfolio Optimization for Market Indexes...
+2026-06-05 07:40:02,504 - INFO - Downloading historical data for: ^GSPC, ^IXIC, ^DJI, ^RUT, ^N225
+2026-06-05 07:40:02,508 - INFO - Failed to create TzCache, reason: Error creating TzCache folder: '/home/codespace/.cache/py-yfinance' reason: [Errno 17] File exists: '/home/codespace/.cache/py-yfinance'. TzCache will not be used. Tip: You can direct cache to use a different location with 'set_tz_cache_location(mylocation)'
+2026-06-05 07:40:04,007 - INFO - Data successfully downloaded.
+2026-06-05 07:40:04,007 - INFO - Calculating daily returns and covariance matrix...
+2026-06-05 07:40:04,011 - INFO - Running SciPy SLSQP Optimizer to maximize Sharpe Ratio...
+2026-06-05 07:40:04,063 - INFO - Optimization successful!
+2026-06-05 07:40:04,065 - INFO - Expected Annual Return: 16.59%
+2026-06-05 07:40:04,065 - INFO - Annual Volatility (Risk): 22.38%
+2026-06-05 07:40:04,066 - INFO - Sharpe Ratio: 0.65
+2026-06-05 07:40:04,066 - INFO - ^GSPC: 0.00%
+2026-06-05 07:40:04,066 - INFO - ^IXIC: 39.22%
+2026-06-05 07:40:04,066 - INFO - ^DJI: 58.25%
+2026-06-05 07:40:04,067 - INFO - ^RUT: 2.53%
+2026-06-05 07:40:04,067 - INFO - ^N225: 0.00%
+2026-06-05 07:40:04,072 - INFO - Optimal weights successfully saved to 'optimal_portfolio_weights.csv'.
+2026-06-05 07:49:19,896 - INFO - Starting Portfolio Optimization for Market Indexes...
+2026-06-05 07:49:19,896 - INFO - Downloading historical data for: ^GSPC, ^IXIC, ^DJI, ^RUT, ^N225
+2026-06-05 07:49:21,329 - INFO - Data successfully downloaded.
+2026-06-05 07:49:21,329 - INFO - Calculating daily returns and covariance matrix...
+2026-06-05 07:49:21,336 - INFO - Running SciPy SLSQP Optimizer to maximize Sharpe Ratio...
+2026-06-05 07:49:21,420 - INFO - Optimization successful!
+2026-06-05 07:49:21,423 - INFO - Expected Annual Return: 16.59%
+2026-06-05 07:49:21,424 - INFO - Annual Volatility (Risk): 22.38%
+2026-06-05 07:49:21,424 - INFO - Sharpe Ratio: 0.65
+2026-06-05 07:49:21,425 - INFO - ^GSPC: 0.00%
+2026-06-05 07:49:21,425 - INFO - ^IXIC: 39.22%
+2026-06-05 07:49:21,425 - INFO - ^DJI: 58.25%
+2026-06-05 07:49:21,425 - INFO - ^RUT: 2.53%
+2026-06-05 07:49:21,425 - INFO - ^N225: 0.00%
+2026-06-05 07:49:21,435 - INFO - Optimal weights successfully saved to 'optimal_portfolio_weights.csv'.

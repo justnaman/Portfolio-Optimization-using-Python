@@ -8,8 +8,7 @@ import os
 # ==========================================
 # STEP 1: SET UP LOGGING
 # ==========================================
-# This will create an 'optimization.log' file in your VS Code folder
-# and also print the same messages to your terminal.
+#  print the messages to  terminal.
 logging.basicConfig(
     level=logging.INFO,
     format='%(asctime)s - %(levelname)s - %(message)s',
@@ -24,7 +23,7 @@ logging.info("Starting Portfolio Optimization for Market Indexes...")
 # ==========================================
 # STEP 2: FETCH HISTORICAL DATA
 # ==========================================
-# We use standard Yahoo Finance tickers for major global/market indexes
+# Yahoo Finance tickers for major global/market indexes
 # ^GSPC: S&P 500 (US Large Cap)
 # ^IXIC: NASDAQ Composite (US Tech)
 # ^DJI: Dow Jones Industrial Average (US Blue Chip)
